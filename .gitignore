@@ -1,0 +1,23 @@
+# Beyaz liste: burada adı geçmeyen hiçbir dosya depoya giremez (tarayici_profili, ayarlar.json, .venv …)
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/requirements.txt
+!/destek.json
+!/baslat.bat
+!/baslat.sh
+!/tesvik_kanit.py
+!/arayuz.py
+!/cekirdek.py
+!/isaret.py
+!/puan.py
+!/paket_olustur.py
+!/exe_olustur.py
+!/veri/
+/veri/*
+!/veri/dergi_listesi.csv
+!/testler/
+/testler/*
+!/testler/test_*.py
